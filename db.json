@@ -1,0 +1,28 @@
+{
+  "contacts": [
+    {
+      "id": "1",
+      "name": "Maya R",
+      "phone": "9786754444",
+      "email": "maya@example.com"
+    },
+    {
+      "id": "3",
+      "name": "Sania M",
+      "phone": "7743228889",
+      "email": "sania@example.com"
+    },
+    {
+      "name": "Anakha Praveen",
+      "email": "anakha@example.com",
+      "phone": "9544373349",
+      "id": "4"
+    },
+    {
+      "id": "5",
+      "name": "Sam Mathew",
+      "phone": "7845679876",
+      "email": "sam@example.com"
+    }
+  ]
+}

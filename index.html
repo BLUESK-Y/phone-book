@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Phonebook</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+
+    <header>
+      <div class="logo">
+        <i class="fa-solid fa-address-book"></i>
+        <h2>Phonebook</h2>
+      </div>
+      <button class="add-btn" onclick="openForm()">
+        + Add Contact
+      </button>
+    </header>
+
+    <div class="search-container">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" id="searchInput" placeholder="Search by name or phone...">
+    </div>
+
+    <div id="contactList" class="contact-list"></div>
+
+    <p class="total-count" id="totalCount"></p>
+
+    </div>
+
+    <!-- Modal -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">New Contact</h3>
+                <span onclick="closeForm()">&times;</span>
+            </div>
+
+            <input type="hidden" id="contactId">
+
+            <label>Name</label>
+            <input type="text" id="name" placeholder="Gowri Anil">
+
+            <label>Phone Number</label>
+            <input type="text" id="phone" placeholder="9888829200">
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="gowri@example.com">
+
+            <div class="modal-buttons">
+                <button class="save-btn" onclick="saveContact()">Add Contact</button>
+                <button class="cancel-btn" onclick="closeForm()">Cancel</button>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
